@@ -1,3 +1,3 @@
-Welcome to the Alephium wiki, please navigate through the sidebar to find the relevant wiki for you.
+Hello 👋
 
-This wiki is a mirror of [https://github.com/alephium/wiki](https://github.com/alephium/wiki), where all the updates should happen.
+This wiki has been moved to [https://wiki.alephium.org/](https://wiki.alephium.org/).
